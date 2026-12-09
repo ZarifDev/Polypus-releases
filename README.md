@@ -1,30 +1,38 @@
 # Polypus
 
-Automação de tarefas em blocos visuais para Windows. Monte o fluxo num canvas, rode em segundo plano e execute várias tarefas ao mesmo tempo.
+Visual task automation for Windows.
 
-**[Baixar a versão mais recente](https://github.com/ZarifDev/Polypus-releases/releases/latest)**
+[![Latest release](https://img.shields.io/github/v/release/ZarifDev/Polypus-releases?label=latest&color=blue)](https://github.com/ZarifDev/Polypus-releases/releases/latest)
 
-## O que faz
+Polypus lets you build automations by snapping blocks together on an infinite canvas. Flows run in the background, so you keep using your PC while several tasks run in parallel.
 
-- Monta fluxos encaixando blocos, como no Scratch, com ramificações que rodam em paralelo.
-- Controla janelas de navegador exibidas no próprio canvas, com o login que você já tiver nelas.
-- Copia, move, renomeia e apaga arquivos do PC.
-- Roda em segundo plano, sem tomar o mouse e o teclado.
+[**Download for Windows**](https://github.com/ZarifDev/Polypus-releases/releases/latest)
 
-## Instalação
+## Features
 
-1. Baixe o arquivo `.exe` da versão mais recente.
-2. Abra o instalador e aguarde. Não precisa de administrador.
-3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não é assinado.
+- **Visual flows.** Stack blocks like in Scratch and branch a flow to run parts of it in parallel.
+- **Live browser windows.** Each browser window appears on the canvas, interactive and signed in as you left it.
+- **Background execution.** Browser and file tasks run without taking your mouse or keyboard.
+- **File tasks.** Copy, move, rename and delete files on your PC.
 
-## Atualizações
+## Install
 
-O Polypus confere se há versão nova ao abrir, baixa em segundo plano e instala quando você fecha o app. Não é preciso baixar nada de novo.
+1. Download the `.exe` installer from the [latest release](https://github.com/ZarifDev/Polypus-releases/releases/latest).
+2. Run it. Administrator rights are not required.
+3. If Windows shows "Windows protected your PC", select **More info**, then **Run anyway**. The installer is not code-signed yet, which triggers this warning.
 
-## Requisitos
+## Updates
 
-Windows 10 ou 11, 64 bits.
+Polypus checks for a new version on launch, downloads it in the background and installs it when you close the app.
 
-## Código
+## Requirements
 
-Este repositório traz só os instaladores. O código-fonte é privado.
+Windows 10 or 11, 64-bit.
+
+## Support
+
+Found a problem or have a suggestion? [Open an issue](https://github.com/ZarifDev/Polypus-releases/issues).
+
+## Source code
+
+This repository only hosts installers. The source code is private.
